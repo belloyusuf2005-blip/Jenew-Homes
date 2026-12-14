@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jenew Homes | Land and homes in Abuja, Enugu and Abia</title>
+<meta name="description" content="Jenew Homes Nigeria Limited sells plots, duplexes and estate homes in Abuja, Enugu and Abia.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1626b8;--navy:#0c1244;--palm:#1c7a4b;--mist:#eef1fa;--white:#fff;--ink:#1c2033}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,sans-serif;color:var(--ink);line-height:1.6;background:var(--white)}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1}
+h2{font-size:clamp(1.8rem,5vw,2.6rem);color:var(--navy);margin-bottom:1rem}
+a{color:inherit}
+.wrap{width:min(1080px,100% - 2.5rem);margin:auto}
+header{position:sticky;top:0;background:var(--white);border-bottom:1px solid var(--mist);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:.8rem 0}
+.logo{font:800 1.35rem 'Bricolage Grotesque',sans-serif;color:var(--blue);text-decoration:none}
+nav{display:flex;gap:1rem;font-weight:600;font-size:.95rem}
+nav a{text-decoration:none}
+.hero{background:var(--blue);color:var(--white);padding-top:4rem}
+.hero h1{font-size:clamp(2.5rem,9vw,5rem);max-width:12ch}
+.hero p{max-width:34rem;margin:1.2rem 0 1.8rem;font-size:1.1rem}
+.btn{display:inline-block;border:0;border-radius:6px;padding:.85rem 1.4rem;background:var(--palm);color:var(--white);font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.light{background:var(--white);color:var(--navy);margin-left:.4rem}
+.roof{display:block;width:100%;height:110px;margin-top:2rem}
+section{padding:4rem 0}
+.tabs{display:flex;gap:.5rem;margin:1.5rem 0}
+.tabs button{flex:1;max-width:160px;padding:.7rem;border:2px solid var(--blue);border-radius:6px;background:var(--white);color:var(--blue);font:600 1rem Figtree,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--blue);color:var(--white)}
+.list{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:2rem}
+.list li{border-bottom:1px solid #d5daee;padding:1.1rem 0}
+.list h3{font-size:1.25rem;color:var(--navy)}
+.list a{color:var(--palm);font-weight:600}
+.alt{background:var(--mist)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2.5rem}
+label{display:block;font-weight:600;margin-bottom:.9rem}
+input,select,textarea{display:block;width:100%;margin-top:.3rem;padding:.8rem;border:1px solid #aab2d5;border-radius:6px;font:inherit;background:var(--white)}
+.office{margin-bottom:1.5rem}
+footer{background:var(--navy);color:var(--white);padding:2.5rem 0;font-size:.95rem}
+:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+@media(max-width:560px){nav a:first-child{display:none}.btn.light{margin:.6rem 0 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#">Jenew Homes</a>
+  <nav><a href="#about">About</a><a href="#properties">Properties</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Find your place in Abuja.</h1>
+    <p>Plots, duplexes, smart homes and estates from Jenew Homes, with developments in Enugu and Abia too.</p>
+    <a class="btn" href="#properties">See locations</a>
+    <a class="btn light" href="#contact">Book an inspection</a>
+  </div>
+  <svg class="roof" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#fff" d="M0 100V75L70 35l50 30L200 8l75 55 45-28 80 45v20Z"/>
+  </svg>
+</div>
+
+<section id="properties"><div class="wrap">
+  <h2>Where we build and sell</h2>
+  <p>Choose a state, then ask us about current prices and availability.</p>
+  <div class="tabs" role="tablist">
+    <button role="tab" data-city="Abuja" aria-selected="true">Abuja</button>
+    <button role="tab" data-city="Enugu" aria-selected="false">Enugu</button>
+    <button role="tab" data-city="Abia" aria-selected="false">Abia</button>
+  </div>
+  <ul class="list" id="list"></ul>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap two">
+  <div>
+    <h2>About Jenew Homes</h2>
+    <p>Jenew Homes Nigeria Limited (RC 948063) is a real estate development and property sales company led by MD/CEO Jennifer Onoh.</p>
+  </div>
+  <div>
+    <h2>How buying works</h2>
+    <ol style="padding-left:1.2rem">
+      <li>Tell us your location, property type and budget.</li>
+      <li>Inspect the property with our team.</li>
+      <li>Verify the title documents, ideally with your lawyer.</li>
+      <li>Agree payment terms and sign.</li>
+    </ol>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap two">
+  <div>
+    <h2>Book an inspection</h2>
+    <form id="form">
+      <label>Your name<input id="name" required></label>
+      <label>Location<input id="place" placeholder="e.g. Guzape" required></label>
+      <label>Property type
+        <select id="type"><option>Land plot</option><option>Duplex</option><option>Apartment</option><option>Commercial space</option></select>
+      </label>
+      <label>Message<textarea id="msg" rows="3"></textarea></label>
+      <button class="btn">Send on WhatsApp</button>
+    </form>
+  </div>
+  <div>
+    <h2>Visit us</h2>
+    <p class="office"><strong>Abuja</strong><br>House 6, Algamji Estate Phase 26, Plot 1556, Guzape<br><a href="tel:+2348032075781">+234 803 207 5781</a></p>
+    <p class="office"><strong>Jahi, Abuja</strong><br>Kingfem Plaza<br><a href="tel:+2348139544812">+234 813 954 4812</a></p>
+    <p class="office"><strong>Enugu</strong><br>Shop 63, First Floor, Opposite Kilimanjaro, Shoprite<br><a href="tel:+2348038886361">+234 803 888 6361</a></p>
+    <p><a href="https://instagram.com/jenewhomesofficial">Follow us on Instagram</a></p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© <span id="year"></span> Jenew Homes Nigeria Limited. RC 948063.</div></footer>
+
+<script>
+const WHATSAPP = "2348032075781";
+const data = {
+  Abuja: [
+    ["Katampe Extension","Includes Jenew Nap City Phase 1"],
+    ["Gwarinpa / Karsana","Jenew Homes Estate"],
+    ["Guzape","Plots and homes"],
+    ["Asokoro","Plots and homes"],
+    ["Wuye","Plots and homes"],
+    ["Life Camp","Plots and homes"],
+    ["Kado","Plots and homes"],
+    ["Idu","Plots and homes"]
+  ],
+  Enugu: [
+    ["NAF Valley Estate","Estate development"],
+    ["Jenew Signature","Trans Ekulu Phase 6"],
+    ["Lion Business Park","Commercial development"],
+    ["GRA","Luxury homes"]
+  ],
+  Abia: [["Abia State","Land and property opportunities"]]
+};
+const list = document.getElementById("list");
+const wa = text => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+
+function show(city){
+  list.innerHTML = data[city].map(([name, info]) =>
+    `<li><h3>${name}</h3><p>${info}</p>
+     <a href="${wa(`Hello Jenew Homes, I am interested in ${name}, ${city}.`)}">Ask about ${name}</a></li>`
+  ).join("");
+  document.querySelectorAll("[data-city]").forEach(b =>
+    b.setAttribute("aria-selected", b.dataset.city === city));
+}
+document.querySelectorAll("[data-city]").forEach(b => b.onclick = () => show(b.dataset.city));
+show("Abuja");
+
+document.getElementById("form").onsubmit = e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value;
+  location.href = wa(`Hello, my name is ${v("name")}. I am looking for a ${v("type")} in ${v("place")}. ${v("msg")}`);
+};
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
